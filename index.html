@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vegetable Soup — Mini Site</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🥣 Vegetable Soup — My Favorite Food&nbsp;</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="recipe1.html">Recipe 1</a>
+      <a href="recipe2.html">Recipe 2</a>
+    </nav>
+  </header>
+  <main>
+
+  <section class="card">
+    <h2>About Vegetable Soup</h2>
+    <p>
+    Vegetable soup was my grandmas go-to homeamade meal. It's comforting, healthy, and delicious. <br>
+		<br>
+	Veggie soup is:
+    </p>
+    <ul>
+      <li>Packed with fiber, vitamins, and flavor.</li>
+      <li>Easily customizable: swap veggies, herbs, or broth.</li>
+      <li>Great for meal prep and freezing.</li>
+    </ul>
+  </section>
+
+  <section class="grid" style="margin-top:16px">
+<article class="card">
+  <h3>I Want to Eat This</h3>
+  <figure>
+<img src="SoupImages/vegsoup2.png" 
+     alt="Classic vegetable soup in a bowl" 
+     style="width:100%; height:auto; max-height:270px; object-fit:cover;">
+	 <figcaption>Vegetable Soup Close Up</figcaption>
+  </figure>
+</article>
+
+
+    <article class="card">
+      <h3>Mmmmmmm Yummy</h3>
+      <figure>
+<img src="SoupImages/vegsoup1.jpg" 
+     alt="Vegetable beef soup in a pot" 
+     style="width:100%; height:auto; max-height:270px; object-fit:cover;">
+        <figcaption>Vegetable Beef Soup in a Pot</figcaption>
+      </figure>
+    </article>
+  </section>
+
+  <section class="card" style="margin-top:16px">
+    <p><strong>Tip:</strong> Make a biiiiig batch so you can freeze it and have more later!</p>
+  </section>
+
+  </main>
+  <footer>© <span id="year"></span> Regan Smith • Class Assignment
+  </footer>
+  <script>
+    // Auto-year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

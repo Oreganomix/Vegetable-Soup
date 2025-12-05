@@ -1,0 +1,27 @@
+
+HTML Anchors, Relative Links, and Absolute Links
+================================================
+
+1. HTML Anchors
+   In HTML, an *anchor* is created with the <a> tag. Anchors are used to link to other web pages, files, or sections of the same page. 
+   The href attribute inside the <a> tag defines the link’s destination. Example:
+   <a href="about.html">About Us</a>
+
+2. Relative Links
+   A relative link points to a file or page relative to the current location of the HTML file. 
+   These are useful when your pages are stored together in a website folder.
+   - Example (linking to a file in the same folder):
+     <a href="recipe1.html">Recipe 1</a>
+   - Example (linking to a subfolder):
+     <a href="images/soup.jpg">Soup Photo</a>
+
+3. Absolute Links
+   An absolute link gives the full path to the resource, including the domain name (and sometimes protocol like http:// or https://). 
+   These links work anywhere, regardless of where your HTML file lives, because they point to a complete web address.
+   - Example:
+     <a href="https://www.allrecipes.com/recipe/13338/quick-and-easy-vegetable-soup/">Original Recipe</a>
+
+Key Difference:
+- Anchors = the <a> tag itself, used to make links.
+- Relative links = local, based on your project’s folder structure.
+- Absolute links = full web addresses or file paths that don’t depend on where your HTML file is located.
